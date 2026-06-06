@@ -1,0 +1,1148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fairpoint</title>
+  <meta name="description" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- ════════════════════════════════════════════════════════════════
+       SITE CONFIG — the ONLY thing that changes between Fairpoint sites.
+       The orchestrator (/fairpoint) or a re-skin replaces this block.
+       Everything below renders from it. See fairpoint-kit/spec.schema.json.
+       ════════════════════════════════════════════════════════════════ -->
+  <script type="application/json" id="site-config">
+{
+  "slug": "kids-are-weird",
+  "subdomain": "kidsareweird",
+  "repo": "kids-are-weird",
+  "title": "Kids are weird.",
+  "metaDescription": "A 40-question quiz: a 4-year-old, a wellness influencer, or a startup founder — guess who actually said each unhinged, profound-sounding quote. (Usually, it's the kid.)",
+  "h1": "Kids are weird.",
+  "thesis": "Kids, wellness influencers, and startup founders share one superpower: saying completely unhinged things with total conviction and zero context. Your job is to guess who actually said it. Spoiler — when in doubt, it's the <strong>four-year-old</strong>. They out-weird everyone.",
+  "explainerHeading": "The 10-second explainer",
+  "explainer": [
+    {
+      "h3": "The setup",
+      "accent": "--purple-electric",
+      "body": "One quote. Three suspects: a <strong>4-year-old</strong>, a <strong>wellness influencer</strong>, or a <strong>startup founder</strong>. All three speak in confident, context-free declarations. Pick the source."
+    },
+    {
+      "h3": "The tell",
+      "accent": "--coral",
+      "body": "The more profound it sounds, the harder your brain wants to credit an adult. Resist. The kid said it, mid-snack, and meant it more than any of them."
+    }
+  ],
+  "trap": "<strong>The trap:</strong> A quote sounds <em>too</em> wise, too poetic, too quotable to come from someone who still eats glue — so you hand it to the guru or the founder. But kids aren't simple; they're tiny surrealists with no filter and nothing to sell. The honest weirdness is almost always theirs.",
+  "quizHeading": "Quiz: who said it?",
+  "choices": [
+    {
+      "key": "kid",
+      "label": "A 4-year-old",
+      "accent": "--lime"
+    },
+    {
+      "key": "guru",
+      "label": "A wellness influencer",
+      "accent": "--purple-electric"
+    },
+    {
+      "key": "founder",
+      "label": "A startup founder",
+      "accent": "--coral"
+    }
+  ],
+  "breakdownLabels": {
+    "kid": "the 4-year-old",
+    "guru": "the wellness influencer",
+    "founder": "the startup founder"
+  },
+  "pointsPerCorrect": 100,
+  "comboStep": 1,
+  "takeaways": [
+    "Kids speak in pure metaphor because they haven't learned the boring literal version yet.",
+    "Wellness influencers and founders are just kids who found a monetization strategy.",
+    "When a sentence is equal parts nonsense and conviction, bet on the four-year-old.",
+    "The darnedest things aren't mistakes — they're a worldview you forgot you used to have."
+  ],
+  "footer": {
+    "crossPromo": "https://fairpoint.website",
+    "repoUrl": "https://github.com/Paulfrazier/kids-are-weird"
+  },
+  "scenarios": [
+    {
+      "q": "\"I'm not crying, my eyes are just sweating.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A four-year-old caught mid-meltdown, defending their dignity to the very end.",
+        "guru": "Sounds like reframing 101, but no — too honest, and there's nothing to sell.",
+        "founder": "A founder would call it 'optimistic moisture,' but they didn't. It's the kid."
+      }
+    },
+    {
+      "q": "\"When I grow up I want to be a rock so nobody can tell me what to do.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Career planning, age four: maximum autonomy, minimum effort.",
+        "guru": "Reads like a 'stillness' caption, but no influencer aspires to be literally inert.",
+        "founder": "A founder wants to BE the boss, not escape one. Not them."
+      }
+    },
+    {
+      "q": "\"My blanket has feelings and right now it's mad at you.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. The blanket is a person, the slight is real, and you are in trouble.",
+        "guru": "Animism is on-brand for the crystal crowd, but the pettiness gives it away — that's a kid.",
+        "founder": "Founders anthropomorphize their product, not their bedding. Not them."
+      }
+    },
+    {
+      "q": "\"I already had my dream last night so I don't need to sleep again.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Bedtime negotiation via airtight (to a four-year-old) logic.",
+        "guru": "A guru would sell you the dream as 'downloads from source,' but no.",
+        "founder": "Close — founders love skipping sleep — but they'd never admit dreams are optional. Not them."
+      }
+    },
+    {
+      "q": "\"The moon followed me home but I didn't invite it.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Wonder and mild suspicion, perfectly balanced. Classic four.",
+        "guru": "Almost a 'the universe is guiding you' caption — but a kid found the moon clingy first.",
+        "founder": "Too poetic for a pitch. Not the founder."
+      }
+    },
+    {
+      "q": "\"I can't go to school, my legs forgot how to be legs.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. The body has betrayed them and there is simply nothing to be done.",
+        "guru": "A guru calls this 'somatic disconnection' and charges for it. The kid said it free.",
+        "founder": "Founders push through; they don't let legs win. Not them."
+      }
+    },
+    {
+      "q": "\"Water is just spicy air that gave up.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A unified theory of matter, delivered between sips.",
+        "guru": "Sounds like a hydration post that lost the plot, but the surrealism is pure kid.",
+        "founder": "Not quite a disruptive-beverage pitch. The kid got there first."
+      }
+    },
+    {
+      "q": "\"If I close my eyes you can't see me being bad.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Object permanence is a scam and the kid is exploiting the loophole.",
+        "guru": "A guru would say 'what you don't observe, you don't manifest' — but no.",
+        "founder": "Founders want to be seen. Not them."
+      }
+    },
+    {
+      "q": "\"My tummy has a small tummy and the small tummy only wants cookies.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. The dessert-stomach defense, anatomically argued, age four.",
+        "guru": "A guru blames 'gut microbiome cravings,' but this is funnier and realer. Kid.",
+        "founder": "No roadmap here, just cookies. Not the founder."
+      }
+    },
+    {
+      "q": "\"I'm allergic to Tuesdays.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A medical exemption from an entire weekday. Airtight.",
+        "guru": "A wellness influencer would blame 'Tuesday's energy,' but they'd never be this concise.",
+        "founder": "Founders love Tuesdays — it's shipping day. Not them."
+      }
+    },
+    {
+      "q": "\"Grandma is just a baby that waited a really long time.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A complete theory of aging, accidentally profound, totally serious.",
+        "guru": "Sounds like an 'honoring the life cycle' post, but the kid out-philosophized them.",
+        "founder": "Not a growth metaphor they'd reach for. Kid."
+      }
+    },
+    {
+      "q": "\"I didn't eat the marker, the marker ate me a little.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Note the blue mouth, then admire the reframing. Pure four-year-old.",
+        "guru": "Even a guru can't spin a blue tongue this well. Kid.",
+        "founder": "Founders deflect blame, but not THIS creatively. Not them."
+      }
+    },
+    {
+      "q": "\"Time isn't real, it's just the clock making numbers up.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Bedtime stalling that accidentally lands on a physics debate.",
+        "guru": "A guru posts 'time is a construct' weekly — but a kid believes it harder. This one's the kid.",
+        "founder": "A founder would monetize the construct, not dismiss the clock. Not them."
+      }
+    },
+    {
+      "q": "\"I love you more than the part of the sandwich without the crust.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. The highest possible measure of devotion, age four.",
+        "guru": "Too specific and un-monetizable for a gratitude post. Kid.",
+        "founder": "Not a metric on any dashboard. The kid wins."
+      }
+    },
+    {
+      "q": "\"Dogs are just cats that decided to be honest.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A devastating take on both species, delivered without malice.",
+        "guru": "Sounds like a 'live authentically' caption, but the kid said it sharper.",
+        "founder": "Not a market analysis. Kid."
+      }
+    },
+    {
+      "q": "\"I'm three but my soul is four.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. An age-gap flex from someone who just learned what 'four' is.",
+        "guru": "Soul-age is extremely guru — but they'd say 'ancient,' not 'four.' It's the kid.",
+        "founder": "Founders inflate the company's age, not their soul's. Not them."
+      }
+    },
+    {
+      "q": "\"The vacuum eats the floor's hair, that's its job.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A confident, slightly grim explanation of household appliances.",
+        "guru": "No chakras involved. Kid.",
+        "founder": "Not a product they're building. The kid already gets it."
+      }
+    },
+    {
+      "q": "\"If you spell 'no' backwards it's 'on,' so technically you said yes.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Loophole lawyering from someone who just learned to spell.",
+        "guru": "A guru would call it 'flipping the script,' but the kid actually flipped it.",
+        "founder": "Slippery enough for a founder, but too gleeful. It's the kid."
+      }
+    },
+    {
+      "q": "\"Bees are just angry raisins with a job.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Entomology, age four, and frankly hard to argue with.",
+        "guru": "Too funny and un-spiritual for the wellness feed. Kid.",
+        "founder": "Not a pitch. Kid."
+      }
+    },
+    {
+      "q": "\"My birthday should be every day until I'm tired of cake.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A reasonable proposal from someone who has never been tired of cake.",
+        "guru": "A guru says 'celebrate yourself daily,' but won't admit it's about cake. Kid.",
+        "founder": "Founders want growth, not just cake. Not them."
+      }
+    },
+    {
+      "q": "\"The dark isn't scary, it's just the room being shy.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Reassurance invented on the spot, and genuinely lovely. Four.",
+        "guru": "Almost a 'reframe your fear' post — but the kid did it better and for free.",
+        "founder": "Too gentle for a pitch. Kid."
+      }
+    },
+    {
+      "q": "\"Rain is the sky doing a big cry and that's okay.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. Meteorology plus emotional permission, age four.",
+        "guru": "Sounds like an 'it's okay to feel' caption, but the kid beat them to it.",
+        "founder": "Not a weather-API pitch. Kid."
+      }
+    },
+    {
+      "q": "\"My imaginary friend moved out because I wasn't listening to him.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A friendship breakup with someone who doesn't exist. Devastating. Four.",
+        "guru": "Too self-aware and sad-funny for a 'set boundaries' post. Kid.",
+        "founder": "Not a co-founder split, despite the energy. It's the kid."
+      }
+    },
+    {
+      "q": "\"Broccoli is just tiny trees that are mad they got picked.\"",
+      "correct": "kid",
+      "why": {
+        "kid": "Yes. A dinner-table protest dressed up as botany.",
+        "guru": "A guru would praise the 'tiny trees,' not their rage. Kid.",
+        "founder": "Not a supply-chain take. Kid."
+      }
+    },
+    {
+      "q": "\"Hydration is just internal abundance.\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. 'Abundance' is the tell — that word only lives on the wellness feed.",
+        "kid": "A kid loves water facts, but 'abundance' is not in the snack vocabulary. Not them.",
+        "founder": "Founders say 'scalable,' not 'abundance.' Not them."
+      }
+    },
+    {
+      "q": "\"Your gut is your second brain, and mine is very wise.\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. Gut-brain mysticism with a humblebrag. Peak influencer.",
+        "kid": "A kid says their tummy is wise about cookies, not that it's a 'second brain.' Not them.",
+        "founder": "Not a metric. Not the founder."
+      }
+    },
+    {
+      "q": "\"I don't have anxiety, I have unprocessed cosmic data.\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. Reframing a panic attack as a software update. Pure wellness feed.",
+        "kid": "Too many syllables for a four-year-old. Not them.",
+        "founder": "Close — founders love 'data' — but 'cosmic' is guru territory. Not them."
+      }
+    },
+    {
+      "q": "\"Cold plunges taught me that discomfort is a doorway.\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. The cold-plunge-as-enlightenment post writes itself. Influencer.",
+        "kid": "A kid hates cold baths and would say so, loudly. Not them.",
+        "founder": "A founder would, but they'd call it 'embracing the grind.' Not them."
+      }
+    },
+    {
+      "q": "\"I cured my burnout by deleting the word 'should.'\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. Vocabulary as medicine — the wellness feed's favorite cure.",
+        "kid": "A kid doesn't have burnout, just an aversion to naps. Not them.",
+        "founder": "Founders don't admit burnout exists. Not them."
+      }
+    },
+    {
+      "q": "\"Saturn isn't in retrograde, your boundaries are.\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. Astrology weaponized into a boundaries lecture. Unmistakably influencer.",
+        "kid": "A four-year-old has not heard of Saturn's retrograde. Not them.",
+        "founder": "Not a KPI. Not the founder."
+      }
+    },
+    {
+      "q": "\"Mushrooms are the internet of the forest, and I'm just logging on.\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. Mycelium-as-metaphor is the wellness feed's entire personality lately.",
+        "kid": "A kid might love mushrooms but wouldn't 'log on.' Not them.",
+        "founder": "Sounds like a pitch, but a founder would build the platform, not log onto the forest. Not them."
+      }
+    },
+    {
+      "q": "\"Manifesting is just goal-setting that believes in itself.\"",
+      "correct": "guru",
+      "why": {
+        "guru": "Yes. Defending manifestation with a tidy aphorism. Textbook influencer.",
+        "kid": "A kid just wants the thing; they don't theorize the wanting. Not them.",
+        "founder": "Founders set goals, but they'd never say 'manifest' out loud. Not them."
+      }
+    },
+    {
+      "q": "\"We're not a company, we're a movement with a payroll.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. The 'movement' framing plus the payroll wink — only a founder.",
+        "kid": "A four-year-old does not know what payroll is. Not them.",
+        "guru": "A guru wants a 'community,' not a payroll. Not them."
+      }
+    },
+    {
+      "q": "\"I don't take vacations, I take strategic recoveries.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. Rebranding rest as a tactic is a founder's love language.",
+        "kid": "A kid takes naps and calls them an injustice. Not them.",
+        "guru": "A guru takes a 'retreat,' not a 'strategic recovery.' Not them."
+      }
+    },
+    {
+      "q": "\"We're pre-revenue, but post-vision.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. The pre-/post- framing of having no money yet. Deeply founder.",
+        "kid": "A four-year-old has no concept of revenue. Not them.",
+        "guru": "A guru is 'pre-' nothing; they've already arrived. Not them."
+      }
+    },
+    {
+      "q": "\"Our burn rate is high because we're literally on fire — in a good way.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. Spinning a cash crisis into momentum. Founder to the core.",
+        "kid": "A kid would take 'on fire' literally and call 911. Not them.",
+        "guru": "Not enough chakras. Not the guru."
+      }
+    },
+    {
+      "q": "\"I fired my therapist for not believing in the roadmap.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. Outsourcing conviction, then firing the person who wouldn't fake it. Founder.",
+        "kid": "A kid doesn't have a roadmap, just a nap schedule. Not them.",
+        "guru": "A guru would never fire a healer. Not them."
+      }
+    },
+    {
+      "q": "\"We don't have customers yet, we have a community of future believers.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. 'Future believers' is what zero customers sounds like in a pitch. Founder.",
+        "kid": "Too much jargon for a four-year-old. Not them.",
+        "guru": "Close — gurus love 'believers' — but 'customers' gives the founder away."
+      }
+    },
+    {
+      "q": "\"Failure is just a Series A you haven't reframed yet.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. Only a founder turns a funding round into a coping mechanism.",
+        "kid": "A kid has never heard of a Series A. Not them.",
+        "guru": "A guru reframes failure as 'a lesson,' not a funding round. Not them."
+      }
+    },
+    {
+      "q": "\"Sleep is for the post-IPO version of me.\"",
+      "correct": "founder",
+      "why": {
+        "founder": "Yes. Deferring rest until liquidity. Painfully founder.",
+        "kid": "A kid fights sleep but doesn't have an IPO planned. Not them.",
+        "guru": "A guru worships sleep as 'sacred recovery.' Not them."
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    :root {
+      /* ── Playful arcade tokens (source of truth: fairpoint-kit/DESIGN.md) ── */
+      --purple: #4A154B;            /* deep anchor — headings, ink-on-light */
+      --purple-electric: #6D28D9;   /* primary interactive */
+      --lime: #84CC16;              /* correct / points */
+      --lime-ink: #3f6212;          /* readable lime text on light */
+      --coral: #FB5D3C;             /* wrong / combo heat */
+      --gold: #ECB22E;              /* legacy accent / streak flame */
+      --ink: #1d1c1d;
+      --paper: #FBFAFF;
+      --card: #ffffff;
+      --muted: #696969;
+      --border: #e6e6e6;
+      --lime-tint: #f1fae3;
+      --coral-tint: #fdece8;
+      --shadow: 4px 4px 0 var(--ink);
+      --shadow-lg: 6px 6px 0 var(--ink);
+      --radius: 14px;
+      --bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(109,40,217,0.06), transparent 40%),
+        radial-gradient(circle at 88% 0%, rgba(251,93,60,0.06), transparent 38%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    .display {
+      font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 20px 80px;
+    }
+
+    h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 44px;
+      font-weight: 700;
+      margin: 8px 0 10px;
+      color: var(--purple);
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+    }
+
+    .thesis {
+      font-size: 19px;
+      color: var(--ink);
+      margin: 0 0 28px;
+    }
+
+    h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 40px 0 16px;
+      color: var(--purple);
+      letter-spacing: -0.01em;
+    }
+
+    code {
+      background: #efe9f7;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+
+    /* ── Explainer cards ── */
+    .explainer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .def {
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .def h3 {
+      font-family: "Space Grotesk", sans-serif;
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .def p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .trap {
+      background: #fff7ed;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      font-size: 14.5px;
+      box-shadow: var(--shadow);
+    }
+    .trap strong { color: var(--coral); }
+
+    /* ── Arcade HUD ── */
+    .hud {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 38px 0 14px;
+      padding: 12px 16px;
+      background: var(--purple);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      color: #fff;
+    }
+    .hud .score-block {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+    .hud .score-label {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #d7c4d8;
+    }
+    .hud .score-value {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .hud .combo {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--coral);
+      color: #fff;
+      opacity: 0;
+      transform: scale(0.6);
+      transition: opacity 0.2s, transform 0.25s var(--bounce);
+      white-space: nowrap;
+    }
+    .hud .combo.show { opacity: 1; transform: scale(1); }
+    .hud .seg {
+      display: flex;
+      gap: 4px;
+      margin-left: auto;
+      flex: 1 1 auto;
+      justify-content: flex-end;
+      max-width: 55%;
+      flex-wrap: wrap;
+    }
+    .hud .seg i {
+      flex: 1 1 6px;
+      max-width: 16px;
+      height: 8px;
+      border-radius: 3px;
+      background: rgba(255,255,255,0.22);
+      transition: background 0.25s;
+    }
+    .hud .seg i.done { background: var(--lime); }
+    .hud .seg i.current { background: #fff; }
+
+    /* ── Scenario card ── */
+    .scenario {
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-lg);
+    }
+    .scenario.shake { animation: shake 0.4s; }
+    @keyframes shake {
+      0%,100% { transform: translateX(0); }
+      20% { transform: translateX(-7px); }
+      40% { transform: translateX(7px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    .scenario .q {
+      font-size: 18px;
+      margin: 0 0 18px;
+      line-height: 1.45;
+      font-weight: 500;
+    }
+
+    /* ── Chunky choice buttons ── */
+    .choices {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .choices button {
+      flex: 1 1 auto;
+      padding: 14px 16px;
+      border: 2px solid var(--ink);
+      background: #fff;
+      border-radius: 12px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 14.5px;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 var(--ink);
+      transition: transform 0.12s var(--bounce), box-shadow 0.12s, background 0.15s;
+    }
+    .choices button:hover:not(:disabled) {
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+    .choices button:active:not(:disabled) {
+      transform: translate(3px, 3px);
+      box-shadow: 0 0 0 var(--ink);
+    }
+    .choices button:focus-visible {
+      outline: 3px solid var(--purple-electric);
+      outline-offset: 2px;
+    }
+    .choices button.correct {
+      background: var(--lime);
+      color: var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+    .choices button.wrong {
+      background: var(--coral);
+      color: #fff;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+    .choices button.reveal-correct {
+      background: var(--lime-tint);
+      color: var(--lime-ink);
+    }
+    .choices button:disabled { cursor: default; }
+
+    /* ── Feedback ── */
+    .feedback {
+      margin-top: 16px;
+      padding: 13px 16px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      border: 2px solid var(--ink);
+      display: none;
+    }
+    .feedback.show { display: block; animation: pop 0.3s var(--bounce); }
+    @keyframes pop {
+      from { transform: scale(0.96); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .feedback.right { background: var(--lime-tint); }
+    .feedback.wrong { background: var(--coral-tint); }
+    .feedback .verdict { font-weight: 700; margin-right: 4px; font-family: "Space Grotesk", sans-serif; }
+
+    /* ── +points popup ── */
+    .points-pop {
+      position: absolute;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--lime-ink);
+      pointer-events: none;
+      animation: floatUp 0.9s ease-out forwards;
+      z-index: 30;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 0; }
+      15% { opacity: 1; }
+      100% { transform: translateY(-46px); opacity: 0; }
+    }
+
+    /* ── Nav ── */
+    .nav { display: flex; justify-content: flex-end; margin-top: 16px; }
+    .nav button, .summary button {
+      padding: 12px 26px;
+      background: var(--purple-electric);
+      color: #fff;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 var(--ink);
+      transition: transform 0.12s var(--bounce), box-shadow 0.12s;
+    }
+    .nav button:hover, .summary button:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+    .nav button:active, .summary button:active {
+      transform: translate(3px, 3px);
+      box-shadow: 0 0 0 var(--ink);
+    }
+
+    /* ── Summary ── */
+    .summary {
+      background: var(--card);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+    .summary .big-score {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 56px;
+      font-weight: 700;
+      color: var(--purple-electric);
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+      margin: 0 0 4px;
+    }
+    .summary .pct { font-size: 16px; color: var(--muted); margin: 0 0 6px; }
+    .summary .final-score { font-size: 18px; margin: 0 0 10px; }
+    .summary .breakdown { font-size: 14px; color: var(--muted); margin: 0 0 22px; }
+    .summary .grade {
+      display: inline-block;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 2px solid var(--ink);
+      background: var(--lime);
+      margin: 0 0 18px;
+    }
+
+    .submit-cta {
+      margin-top: 16px;
+      padding: 14px 18px;
+      background: #f3eefc;
+      border: 2px dashed var(--purple-electric);
+      border-radius: 12px;
+      font-size: 14px;
+    }
+    .submit-cta a { color: var(--purple-electric); font-weight: 700; text-decoration: none; }
+    .submit-cta a:hover { text-decoration: underline; }
+
+    .takeaways ul { padding-left: 20px; }
+    .takeaways li { margin-bottom: 8px; }
+
+    footer {
+      margin-top: 52px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer .fairpoint { margin-bottom: 6px; }
+    footer .fairpoint a, footer .repo a {
+      color: var(--purple-electric);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+
+    #confetti {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50;
+      display: none;
+    }
+
+    @media (max-width: 540px) {
+      .wrap { padding: 20px 16px 60px; }
+      h1 { font-size: 34px; }
+      .thesis { font-size: 17px; }
+      .explainer { grid-template-columns: 1fr; }
+      .hud .seg { max-width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+  <main class="wrap">
+    <header>
+      <h1 id="h1"></h1>
+      <p class="thesis" id="thesis"></p>
+    </header>
+
+    <h2 id="explainer-heading"></h2>
+    <div class="explainer" id="explainer"></div>
+    <div class="trap" id="trap"></div>
+
+    <div class="hud" id="hud">
+      <div class="score-block">
+        <span class="score-label">Score</span>
+        <span class="score-value" id="score">0</span>
+      </div>
+      <span class="combo" id="combo">🔥 ×1</span>
+      <div class="seg" id="seg"></div>
+    </div>
+
+    <h2 id="quiz-heading"></h2>
+    <div id="quiz"></div>
+
+    <div class="submit-cta" id="submit-cta"></div>
+
+    <h2>Takeaways</h2>
+    <div class="takeaways"><ul id="takeaways"></ul></div>
+
+    <footer>
+      <div class="fairpoint">More from <a id="cross-promo" href="#" target="_blank" rel="noopener">Fairpoint →</a></div>
+      <span class="repo">A tiny educational app. <a id="repo-link" href="#" target="_blank" rel="noopener">Source on GitHub</a>.</span>
+    </footer>
+  </main>
+
+  <script>
+    // ── Load config ──────────────────────────────────────────────────
+    const CFG = JSON.parse(document.getElementById("site-config").textContent);
+    const SCENARIOS = CFG.scenarios;
+    const CHOICES = CFG.choices;
+    const POINTS = CFG.pointsPerCorrect ?? 100;
+    const COMBO_STEP = CFG.comboStep ?? 1;
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      })[c]);
+    }
+    function accentVar(a) { return a && a.startsWith("--") ? `var(${a})` : (a || "var(--ink)"); }
+
+    // ── Static chrome from config ────────────────────────────────────
+    document.title = CFG.title;
+    document.querySelector('meta[name="description"]').setAttribute("content", CFG.metaDescription || "");
+    document.getElementById("h1").textContent = CFG.h1;
+    document.getElementById("thesis").innerHTML = CFG.thesis;                 // trusted (author copy)
+    document.getElementById("explainer-heading").textContent = CFG.explainerHeading || "The 30-second explainer";
+    document.getElementById("trap").innerHTML = CFG.trap;                     // trusted
+    document.getElementById("quiz-heading").textContent = CFG.quizHeading || "Quiz";
+
+    document.getElementById("explainer").replaceChildren(...(CFG.explainer || []).map(e => {
+      const div = document.createElement("div");
+      div.className = "def";
+      const h3 = document.createElement("h3");
+      h3.textContent = e.h3;
+      h3.style.color = accentVar(e.accent);
+      const p = document.createElement("p");
+      p.innerHTML = e.body;                                                   // trusted
+      div.append(h3, p);
+      return div;
+    }));
+
+    document.getElementById("takeaways").replaceChildren(...(CFG.takeaways || []).map(t => {
+      const li = document.createElement("li");
+      li.innerHTML = t;                                                       // trusted
+      return li;
+    }));
+
+    if (CFG.footer?.repoUrl) {
+      const contribUrl = CFG.footer.repoUrl.replace(/\/$/, "") + "/blob/main/CONTRIBUTING.md";
+      document.getElementById("submit-cta").innerHTML =
+        `Got a good scenario? <a href="${escapeHtml(contribUrl)}" target="_blank" rel="noopener">Submit one as a PR →</a>`;
+      document.getElementById("repo-link").href = CFG.footer.repoUrl;
+    }
+    if (CFG.footer?.crossPromo) document.getElementById("cross-promo").href = CFG.footer.crossPromo;
+
+    // ── Per-choice accent colors (generated, not hard-coded selectors) ──
+    const styleEl = document.createElement("style");
+    styleEl.textContent = CHOICES.map(c =>
+      `.choices button[data-choice="${c.key}"]{color:${accentVar(c.accent)};}` +
+      `.choices button[data-choice="${c.key}"].correct,` +
+      `.choices button[data-choice="${c.key}"].wrong{color:inherit;}`
+    ).join("\n");
+    document.head.appendChild(styleEl);
+
+    // ── State ────────────────────────────────────────────────────────
+    const quizEl = document.getElementById("quiz");
+    const scoreEl = document.getElementById("score");
+    const comboEl = document.getElementById("combo");
+    const segEl = document.getElementById("seg");
+    const hudEl = document.getElementById("hud");
+
+    let order = [], idx = 0, correct = 0, score = 0, streak = 0, byCorrect = {};
+
+    function freshTally() { return Object.fromEntries(CHOICES.map(c => [c.key, 0])); }
+    function shuffle(a) {
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function buildSegments() {
+      segEl.replaceChildren(...SCENARIOS.map(() => document.createElement("i")));
+    }
+    function updateSegments() {
+      [...segEl.children].forEach((s, i) => {
+        s.className = i < idx ? "done" : (i === idx ? "current" : "");
+      });
+    }
+    function setCombo() {
+      const mult = comboMultiplier();
+      if (streak >= 2) {
+        comboEl.textContent = `🔥 ×${mult}`;
+        comboEl.classList.add("show");
+      } else {
+        comboEl.classList.remove("show");
+      }
+    }
+    function comboMultiplier() { return Math.max(1, 1 + (streak - 1) * COMBO_STEP); }
+
+    function animateScore(to) {
+      const from = parseInt(scoreEl.textContent.replace(/\D/g, ""), 10) || 0;
+      const start = performance.now(), dur = 500;
+      function tick(now) {
+        const p = Math.min(1, (now - start) / dur);
+        scoreEl.textContent = Math.round(from + (to - from) * p).toLocaleString();
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    function startQuiz() {
+      order = shuffle([...Array(SCENARIOS.length).keys()]);
+      idx = 0; correct = 0; score = 0; streak = 0; byCorrect = freshTally();
+      scoreEl.textContent = "0";
+      comboEl.classList.remove("show");
+      buildSegments();
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      updateSegments();
+      const s = SCENARIOS[order[idx]];
+      const last = idx === SCENARIOS.length - 1;
+      const card = document.createElement("div");
+      card.className = "scenario";
+      card.style.position = "relative";
+
+      const choiceBtns = CHOICES.map(c =>
+        `<button data-choice="${escapeHtml(c.key)}">${escapeHtml(c.label)}</button>`
+      ).join("");
+
+      card.innerHTML = `
+        <p class="q">${escapeHtml(s.q)}</p>
+        <div class="choices">${choiceBtns}</div>
+        <div class="feedback"></div>
+        <div class="nav" style="display:none"><button id="next-btn">${last ? "See results →" : "Next →"}</button></div>
+      `;
+
+      const buttons = card.querySelectorAll(".choices button");
+      const feedback = card.querySelector(".feedback");
+      const nav = card.querySelector(".nav");
+
+      buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const choice = btn.dataset.choice;
+          const isRight = choice === s.correct;
+          buttons.forEach(b => b.disabled = true);
+
+          if (isRight) {
+            btn.classList.add("correct");
+            correct++; streak++; byCorrect[s.correct]++;
+            const gained = POINTS * comboMultiplier();
+            score += gained;
+            animateScore(score);
+            setCombo();
+            popPoints(btn, gained);
+          } else {
+            btn.classList.add("wrong");
+            streak = 0;
+            setCombo();
+            card.classList.add("shake");
+            setTimeout(() => card.classList.remove("shake"), 400);
+            const rightBtn = card.querySelector(`button[data-choice="${CSS.escape(s.correct)}"]`);
+            if (rightBtn) rightBtn.classList.add("reveal-correct");
+          }
+
+          feedback.classList.add("show", isRight ? "right" : "wrong");
+          feedback.innerHTML = `<span class="verdict">${isRight ? "✓ Correct." : "✗ Not quite."}</span>${s.why[choice]}`; // trusted
+          nav.style.display = "flex";
+        });
+      });
+
+      card.querySelector("#next-btn").addEventListener("click", () => {
+        idx++;
+        if (idx >= SCENARIOS.length) renderSummary();
+        else { renderQuestion(); scrollToQuiz(); }
+      });
+
+      quizEl.replaceChildren(card);
+    }
+
+    function popPoints(btn, amount) {
+      const card = btn.closest(".scenario");
+      const pop = document.createElement("div");
+      pop.className = "points-pop";
+      pop.textContent = `+${amount.toLocaleString()}`;
+      pop.style.left = (btn.offsetLeft + btn.offsetWidth / 2 - 20) + "px";
+      pop.style.top = (btn.offsetTop - 10) + "px";
+      card.appendChild(pop);
+      setTimeout(() => pop.remove(), 900);
+    }
+
+    function gradeFor(pct) {
+      if (pct >= 90) return { label: "Slack sensei 🥷", bg: "var(--lime)" };
+      if (pct >= 70) return { label: "Solid etiquette ✓", bg: "var(--lime)" };
+      if (pct >= 50) return { label: "Getting there", bg: "var(--gold)" };
+      return { label: "Room to grow", bg: "var(--coral)" };
+    }
+
+    function renderSummary() {
+      updateSegments();
+      [...segEl.children].forEach(s => s.className = "done");
+      const pct = Math.round((correct / SCENARIOS.length) * 100);
+      const grade = gradeFor(pct);
+      const breakdown = CHOICES
+        .map(c => `${(CFG.breakdownLabels?.[c.key]) || c.label}: ${byCorrect[c.key]}`)
+        .join(" · ");
+
+      const card = document.createElement("div");
+      card.className = "summary";
+      card.innerHTML = `
+        <div class="big-score" id="sum-score">0</div>
+        <p class="pct">points · ${pct}% correct</p>
+        <span class="grade" style="background:${grade.bg}">${grade.label}</span>
+        <p class="final-score">You got <strong>${correct}</strong> of ${SCENARIOS.length} right.</p>
+        <p class="breakdown">Correct by choice — ${escapeHtml(breakdown)}</p>
+        <button id="restart-btn">Play again ↺</button>
+      `;
+      quizEl.replaceChildren(card);
+
+      // count-up the final score
+      const target = score, el = card.querySelector("#sum-score");
+      const start = performance.now(), dur = 900;
+      (function tick(now) {
+        const p = Math.min(1, (now - start) / dur);
+        el.textContent = Math.round(target * p).toLocaleString();
+        if (p < 1) requestAnimationFrame(tick);
+      })(performance.now());
+
+      card.querySelector("#restart-btn").addEventListener("click", () => { startQuiz(); scrollToQuiz(); });
+      if (pct >= 70) fireConfetti();
+    }
+
+    function scrollToQuiz() {
+      window.scrollTo({ top: hudEl.offsetTop - 8, behavior: "smooth" });
+    }
+
+    // ── Tiny dependency-free confetti ────────────────────────────────
+    function fireConfetti() {
+      const canvas = document.getElementById("confetti");
+      const ctx = canvas.getContext("2d");
+      const dpr = window.devicePixelRatio || 1;
+      canvas.style.display = "block";
+      canvas.width = innerWidth * dpr; canvas.height = innerHeight * dpr;
+      ctx.scale(dpr, dpr);
+      const colors = ["#6D28D9", "#84CC16", "#FB5D3C", "#ECB22E", "#4A154B"];
+      const parts = Array.from({ length: 130 }, () => ({
+        x: innerWidth / 2, y: innerHeight / 3,
+        vx: (Math.random() - 0.5) * 14, vy: Math.random() * -12 - 4,
+        s: Math.random() * 7 + 4, c: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3
+      }));
+      const t0 = performance.now();
+      (function frame(now) {
+        const elapsed = now - t0;
+        ctx.clearRect(0, 0, innerWidth, innerHeight);
+        parts.forEach(p => {
+          p.vy += 0.32; p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+          ctx.fillStyle = p.c; ctx.fillRect(-p.s / 2, -p.s / 2, p.s, p.s * 0.6);
+          ctx.restore();
+        });
+        if (elapsed < 2600) requestAnimationFrame(frame);
+        else { ctx.clearRect(0, 0, innerWidth, innerHeight); canvas.style.display = "none"; }
+      })(t0);
+    }
+
+    // ── Keyboard support: 1..9 to answer, Enter to advance ───────────
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        const next = document.getElementById("next-btn");
+        if (next && next.offsetParent !== null) { next.click(); return; }
+        const restart = document.getElementById("restart-btn");
+        if (restart) restart.click();
+        return;
+      }
+      const n = parseInt(e.key, 10);
+      if (n >= 1 && n <= CHOICES.length) {
+        const btns = quizEl.querySelectorAll(".choices button");
+        if (btns[n - 1] && !btns[n - 1].disabled) btns[n - 1].click();
+      }
+    });
+
+    startQuiz();
+  </script>
+</body>
+</html>
